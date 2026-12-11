@@ -1,6 +1,6 @@
 # Duit Tracker (Android)
 
-Versi aplikasi Android dari **Duit Tracker Pro v1.2 (SukaCuan)**. Isinya kosong, tanpa catatan transaksi. Yang sudah terisi hanya kategori dan sub kategori bawaan.
+Versi aplikasi Android dari **Duit Tracker v1.0**. Isinya kosong, tanpa catatan transaksi. Yang sudah terisi hanya kategori dan sub kategori bawaan.
 
 ## Isi aplikasi
 
