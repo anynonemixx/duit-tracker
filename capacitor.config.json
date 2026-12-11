@@ -1,0 +1,12 @@
+{
+  "appId": "com.duittracker.app",
+  "appName": "Duit Tracker",
+  "webDir": "www",
+  "backgroundColor": "#f4f6f5",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_duit",
+      "iconColor": "#0f766e"
+    }
+  }
+}
